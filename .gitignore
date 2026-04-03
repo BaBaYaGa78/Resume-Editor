@@ -1,0 +1,15 @@
+*
+!generate_resume.py
+!README.md
+!.gitignore
+
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+.venv/
+*.docx
+*.pdf
